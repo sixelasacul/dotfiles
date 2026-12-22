@@ -1,0 +1,49 @@
+{
+  "dankActions": {
+    "enabled": true,
+    "variants": [
+      {
+        "icon": "terminal",
+        "displayText": "VK",
+        "displayCommand": "",
+        "clickCommand": "kbd --toggle",
+        "middleClickCommand": "",
+        "rightClickCommand": "",
+        "updateInterval": 1,
+        "showIcon": true,
+        "showText": true,
+        "visibilityCommand": "pgrep -x wvkbd-deskintl",
+        "visibilityInterval": 1,
+        "id": "variant_1787149573772",
+        "name": "VK"
+      },
+      {
+        "icon": "terminal",
+        "displayText": "RS",
+        "displayCommand": "",
+        "clickCommand": "rs --toggle",
+        "middleClickCommand": "",
+        "rightClickCommand": "",
+        "updateInterval": 1,
+        "showIcon": false,
+        "showText": true,
+        "visibilityCommand": "rs --can-rotate",
+        "visibilityInterval": 1,
+        "id": "variant_1787683573296",
+        "name": "RS"
+      }
+    ]
+  },
+  "dankHooks": {
+    "enabled": true
+  },
+  "dankLauncherKeys": {
+    "enabled": true
+  },
+  "dankKDEConnect": {
+    "enabled": true
+  },
+  "nvidiaGpuDankbarMonitor": {
+    "enabled": true
+  }
+}
