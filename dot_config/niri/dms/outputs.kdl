@@ -5,6 +5,18 @@ output "DP-3" {
     scale 1
     position x=0 y=0
     variable-refresh-rate
+    hot-corners {
+        off
+    }
+    layout {
+        always-center-single-column
+    }
+}
+
+output "eDP-1" {
+    mode "1920x1200@60.002"
+    scale 1.25
+    position x=0 y=0
     focus-at-startup
     hot-corners {
         off
@@ -18,6 +30,7 @@ output "DP-1" {
     mode "2560x1440@59.951"
     scale 1
     position x=2560 y=0
+    focus-at-startup
     hot-corners {
         off
     }
